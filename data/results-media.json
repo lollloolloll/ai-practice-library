@@ -1176,6 +1176,83 @@
     "auto": true,
     "date": "2026-11-20"
    }
+  ],
+  "digicam-2000s": [
+   {
+    "src": "assets/results/image/digicam-2000s.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "Portrait of a young woman with a copper bob haircut, a lake and hills softly blurred behind her, early 2000s digicam",
+    "note": "원본 인물과 장면을 유지하며 날짜 각인 없이 저화소 노이즈와 강한 플래시의 2000년대 초 디카 효과를 적용했습니다.",
+    "auto": true,
+    "date": "2026-11-23"
+   }
+  ],
+  "vintage-80s-photo": [
+   {
+    "src": "assets/results/image/vintage-80s-photo.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "Portrait of a young woman with a copper bob haircut, a lake and hills softly blurred behind her, 80s vintage photo",
+    "note": "원본의 인물과 호수 배경, 구도를 유지하면서 따뜻한 색감과 소프트 포커스, 필름 그레인으로 80년대 빈티지 사진 효과를 적용했습니다.",
+    "auto": true,
+    "date": "2026-11-23"
+   }
+  ],
+  "sony-a7": [
+   {
+    "src": "assets/results/image/sony-a7.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "Portrait of a young woman with a copper bob haircut, a lake and hills softly blurred behind her, shot on Sony A7 IV",
+    "note": "원본의 인물과 호수 배경 구도를 유지하면서 Sony A7 IV로 촬영한 듯 선명한 디테일과 깨끗하고 풍부한 계조를 적용했습니다.",
+    "auto": true,
+    "date": "2026-11-23"
+   }
+  ],
+  "medium-format": [
+   {
+    "src": "assets/results/image/medium-format.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "Portrait of a young woman with a copper bob haircut, a lake and hills softly blurred behind her, medium format, Hasselblad",
+    "note": "원본의 인물과 호수 배경 구도를 유지하면서 핫셀블라드 중형 카메라 느낌의 섬세한 디테일, 풍부한 계조와 부드러운 심도 변화를 적용했습니다.",
+    "auto": true,
+    "date": "2026-11-23"
+   }
+  ],
+  "large-format": [
+   {
+    "src": "assets/results/image/large-format.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "Portrait of a young woman with a copper bob haircut, a lake and hills softly blurred behind her, large format 8x10 view camera",
+    "note": "원본 인물과 호수 배경 구도를 유지하며 8×10 대형 뷰 카메라의 정밀한 질감과 은은한 틸트 초점 효과를 적용했습니다.",
+    "auto": true,
+    "date": "2026-11-23"
+   }
+  ],
+  "film-grain": [
+   {
+    "src": "assets/results/image/film-grain.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "Portrait of a young woman with a copper bob haircut, a lake and hills softly blurred behind her, film grain",
+    "note": "원본 인물과 호수 배경의 구도를 유지하면서 미세한 필름 입자를 더해 아날로그 질감을 적용했습니다.",
+    "auto": true,
+    "date": "2026-11-23"
+   }
+  ],
+  "cctv-footage": [
+   {
+    "src": "assets/results/image/cctv-footage.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "An empty downtown street with tram tracks running between tall buildings, CCTV security camera footage",
+    "note": "동일한 도심 거리에 높은 CCTV 시점과 낮은 화질을 적용했으며 텍스트 금지 규칙에 따라 타임스탬프는 제외했습니다.",
+    "auto": true,
+    "date": "2026-11-23"
+   }
   ]
  }
 }
