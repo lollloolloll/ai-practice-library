@@ -1253,6 +1253,83 @@
     "auto": true,
     "date": "2026-11-23"
    }
+  ],
+  "editorial-fashion": [
+   {
+    "src": "assets/results/image/editorial-fashion.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "Portrait of a young woman with a copper bob haircut, a lake and hills softly blurred behind her, fashion editorial",
+    "note": "같은 인물과 호수 배경을 유지하며 패션 화보 느낌의 포즈, 네이비 재킷 스타일링과 입체적인 조명을 적용했습니다.",
+    "auto": true,
+    "date": "2026-11-24"
+   }
+  ],
+  "studio-portrait": [
+   {
+    "src": "assets/results/image/studio-portrait.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "Portrait of a young woman with a copper bob haircut, a lake and hills softly blurred behind her, studio portrait, seamless backdrop",
+    "note": "인물과 구도를 유지하면서 호수와 언덕을 단색 스튜디오 배경지로 바꾸고 부드럽게 통제된 조명을 적용했습니다.",
+    "auto": true,
+    "date": "2026-11-24"
+   }
+  ],
+  "environmental-portrait": [
+   {
+    "src": "assets/results/image/environmental-portrait.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "Portrait of a young woman with a copper bob haircut, a lake and hills softly blurred behind her, environmental portrait",
+    "note": "같은 인물과 호숫가 장면을 유지하며 구도를 넓히고 배경을 선명하게 해 주변 환경과 함께 담았습니다.",
+    "auto": true,
+    "date": "2026-11-24"
+   }
+  ],
+  "product-photography": [
+   {
+    "src": "assets/results/image/product-photography.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "A white ceramic mug on a white table against a plain wall, commercial product photography",
+    "note": "기존 머그와 구도를 유지하면서 배경을 정돈하고 반사·하이라이트와 초점을 광고용 제품 사진처럼 조절했습니다.",
+    "auto": true,
+    "date": "2026-11-24"
+   }
+  ],
+  "hero-shot": [
+   {
+    "src": "assets/results/image/hero-shot.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "A white ceramic mug on a white table against a plain wall, hero shot",
+    "note": "같은 흰 머그와 배경을 유지하면서 살짝 낮은 시점에서 머그를 화면 중앙에 크게 담았습니다.",
+    "auto": true,
+    "date": "2026-11-24"
+   }
+  ],
+  "food-photography": [
+   {
+    "src": "assets/results/image/food-photography.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "A white ceramic mug on a white table against a plain wall, food photography",
+    "note": "원본 구도를 유지하며 얕은 심도와 측면 자연광, 은은한 김과 도자기 윤기를 적용했습니다.",
+    "auto": true,
+    "date": "2026-11-24"
+   }
+  ],
+  "architectural-photography": [
+   {
+    "src": "assets/results/image/architectural-photography.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "An empty downtown street with tram tracks running between tall buildings, architectural photography",
+    "note": "같은 거리와 트램 선로 구도를 유지하면서 건물 수직선을 바로 세우고 광각과 깊은 심도의 건축 사진 표현을 적용했습니다.",
+    "auto": true,
+    "date": "2026-11-24"
+   }
   ]
  }
 }
