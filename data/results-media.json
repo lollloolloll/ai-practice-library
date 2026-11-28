@@ -1330,6 +1330,105 @@
     "auto": true,
     "date": "2026-11-24"
    }
+  ],
+  "documentary": [
+   {
+    "src": "assets/results/image/documentary.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "Portrait of a young woman with a copper bob haircut, a lake and hills softly blurred behind her, documentary photojournalism",
+    "note": "같은 인물과 호수 배경의 구도를 유지하면서 자연광과 사실적인 피부 질감의 다큐멘터리 보도사진 톤을 적용했습니다.",
+    "auto": true,
+    "date": "2026-11-28"
+   }
+  ],
+  "astrophotography": [
+   {
+    "src": "assets/results/image/astrophotography.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "An empty downtown street with tram tracks running between tall buildings, astrophotography, Milky Way",
+    "note": "기존 도심 거리와 구도를 유지하면서 별과 은하수가 보이는 장노출 밤하늘로 변경했습니다.",
+    "auto": true,
+    "date": "2026-11-28"
+   }
+  ],
+  "ugc-selfie": [
+   {
+    "src": "assets/results/image/ugc-selfie.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "Portrait of a young woman with a copper bob haircut, a lake and hills softly blurred behind her, smartphone selfie, UGC style",
+    "note": "원본 인물과 호수 배경을 유지하며 스마트폰 전면 카메라의 넓은 화각과 미세한 왜곡, 자연스러운 셀피 질감을 적용했습니다.",
+    "auto": true,
+    "date": "2026-11-28"
+   }
+  ],
+  "oil-painting": [
+   {
+    "src": "assets/results/image/oil-painting.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "Portrait of a young woman with a copper bob haircut, a lake and hills softly blurred behind her, oil painting, impasto",
+    "note": "원본 인물과 호수·언덕 배경의 구도를 유지하며 두꺼운 붓터치와 물감 질감의 임파스토 유화를 적용했습니다.",
+    "auto": true,
+    "date": "2026-11-28"
+   }
+  ],
+  "watercolor": [
+   {
+    "src": "assets/results/image/watercolor.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "A horse-drawn hay wagon crossing a shallow river beside a farmhouse in the English countryside, watercolor",
+    "note": "원본의 장면과 구도를 유지하며 투명한 물감의 번짐과 종이 질감이 드러나는 부드러운 수채화로 바꿨습니다.",
+    "auto": true,
+    "date": "2026-11-28"
+   }
+  ],
+  "gouache": [
+   {
+    "src": "assets/results/image/gouache.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "A horse-drawn hay wagon crossing a shallow river beside a farmhouse in the English countryside, gouache",
+    "note": "원본의 시골 풍경과 구도를 유지하며 불투명하고 매트한 색면과 붓질의 과슈 질감을 적용했습니다.",
+    "auto": true,
+    "date": "2026-11-28"
+   }
+  ],
+  "acrylic": [
+   {
+    "src": "assets/results/image/acrylic.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "A horse-drawn hay wagon crossing a shallow river beside a farmhouse in the English countryside, acrylic painting",
+    "note": "원본의 장면과 구도를 유지하면서 선명한 색과 마른 붓자국이 드러나는 아크릴 회화로 바꿨습니다.",
+    "auto": true,
+    "date": "2026-11-28"
+   }
+  ],
+  "ink-wash": [
+   {
+    "src": "assets/results/image/ink-wash.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "A horse-drawn hay wagon crossing a shallow river beside a farmhouse in the English countryside, ink wash painting (sumi-e)",
+    "note": "원본의 시골 풍경과 마차 구도를 유지하면서 먹의 농담과 여백을 살린 수묵화로 바꾸었습니다.",
+    "auto": true,
+    "date": "2026-11-28"
+   }
+  ],
+  "charcoal": [
+   {
+    "src": "assets/results/image/charcoal.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "Portrait of a young woman with a copper bob haircut, a lake and hills softly blurred behind her, charcoal sketch",
+    "note": "원본 인물과 호수·언덕 배경의 구도를 유지하며 거칠고 번진 흑백 목탄 스케치로 변경했습니다.",
+    "auto": true,
+    "date": "2026-11-28"
+   }
   ]
  }
 }
