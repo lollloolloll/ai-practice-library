@@ -1429,6 +1429,83 @@
     "auto": true,
     "date": "2026-11-28"
    }
+  ],
+  "pencil-sketch": [
+   {
+    "src": "assets/results/image/pencil-sketch.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "Portrait of a young woman with a copper bob haircut, a lake and hills softly blurred behind her, graphite pencil sketch",
+    "note": "원본의 인물과 배경 구도를 유지하며 가는 연필선과 빗금으로 표현한 흑연 스케치로 바꿨습니다.",
+    "auto": true,
+    "date": "2026-12-07"
+   }
+  ],
+  "flat-vector": [
+   {
+    "src": "assets/results/image/flat-vector.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "Portrait of a young woman with a copper bob haircut, a lake and hills softly blurred behind her, flat vector illustration",
+    "note": "원본 인물과 호수·언덕 구도를 유지하며 단순한 도형과 색면 중심의 벡터 일러스트로 변환했습니다.",
+    "auto": true,
+    "date": "2026-12-07"
+   }
+  ],
+  "cel-shaded-anime": [
+   {
+    "src": "assets/results/image/cel-shaded-anime.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "Portrait of a young woman with a copper bob haircut, a lake and hills softly blurred behind her, cel-shaded anime style",
+    "note": "원본 인물과 호수·언덕 배경 구도를 유지하며 뚜렷한 윤곽선과 단계별 명암의 셀 셰이딩 애니 스타일로 변환했습니다.",
+    "auto": true,
+    "date": "2026-12-07"
+   }
+  ],
+  "comic-book": [
+   {
+    "src": "assets/results/image/comic-book.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "Portrait of a young woman with a copper bob haircut, a lake and hills softly blurred behind her, comic book style, halftone",
+    "note": "원본의 인물과 호수·언덕 구도를 유지하면서 굵은 잉크선과 하프톤 망점, 강한 원색의 만화책 스타일을 적용했습니다.",
+    "auto": true,
+    "date": "2026-12-07"
+   }
+  ],
+  "claymation": [
+   {
+    "src": "assets/results/image/claymation.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "Portrait of a young woman with a copper bob haircut, a lake and hills softly blurred behind her, claymation, plasticine",
+    "note": "원본 인물과 호수 배경 구도를 유지하며 지문 자국이 남은 플라스티신 점토 인형의 스톱모션 질감을 적용했습니다.",
+    "auto": true,
+    "date": "2026-12-07"
+   }
+  ],
+  "diorama": [
+   {
+    "src": "assets/results/image/diorama.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "An empty downtown street with tram tracks running between tall buildings, miniature diorama",
+    "note": "원본의 거리와 전차 선로 구도를 유지하며 건물과 도로를 작은 세트장 같은 축소 모형 질감으로 바꿨습니다.",
+    "auto": true,
+    "date": "2026-12-07"
+   }
+  ],
+  "felt-craft": [
+   {
+    "src": "assets/results/image/felt-craft.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "Portrait of a young woman with a copper bob haircut, a lake and hills softly blurred behind her, needle felt / papercraft",
+    "note": "원본의 인물과 호수 배경 구도를 유지하면서 양모 펠트 공예의 섬유 질감을 적용했습니다.",
+    "auto": true,
+    "date": "2026-12-07"
+   }
   ]
  }
 }

@@ -53,5 +53,20 @@
   "tries": 1,
   "last": "skip: 야생동물 촬영을 의미 있게 적용하려면 인물 피사체를 바꿔야 하므로 동일한 인물과 장면을 유지하는 조건과 충돌합니다.",
   "final": true
+ },
+ "line-art": {
+  "tries": 1,
+  "last": "fail: 15분 안에 끝나지 않았어요",
+  "final": false
+ },
+ "3d-render": {
+  "tries": 1,
+  "last": "fail: 15분 안에 끝나지 않았어요",
+  "final": false
+ },
+ "pixel-art": {
+  "tries": 1,
+  "last": "skip: 이미지 생성 도구의 응답 지연으로 결과 생성 및 out.png 저장을 확인하지 못했습니다.",
+  "final": true
  }
 }
