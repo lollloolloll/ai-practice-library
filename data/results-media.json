@@ -1506,6 +1506,105 @@
     "auto": true,
     "date": "2026-12-07"
    }
+  ],
+  "line-art": [
+   {
+    "src": "assets/results/image/line-art.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "Portrait of a young woman with a copper bob haircut, a lake and hills softly blurred behind her, clean line art",
+    "note": "원본의 인물과 호수·언덕 구도를 유지하며 색과 명암을 제거하고 깔끔한 검은 윤곽선 중심의 선화로 변환했습니다.",
+    "auto": true,
+    "date": "2026-12-09"
+   }
+  ],
+  "3d-render": [
+   {
+    "src": "assets/results/image/3d-render.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "Portrait of a young woman with a copper bob haircut, a lake and hills softly blurred behind her, 3D render",
+    "note": "원본 인물과 구도를 유지하면서 매끈한 표면과 입체적인 재질·조명이 드러나는 3D 렌더로 변경했습니다.",
+    "auto": true,
+    "date": "2026-12-09"
+   }
+  ],
+  "low-poly": [
+   {
+    "src": "assets/results/image/low-poly.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "Portrait of a young woman with a copper bob haircut, a lake and hills softly blurred behind her, low poly",
+    "note": "원본의 인물과 호수·언덕 배경 구도를 유지하면서 각진 다각형 면이 드러나는 로우 폴리 3D 스타일로 변경했습니다.",
+    "auto": true,
+    "date": "2026-12-09"
+   }
+  ],
+  "woodblock-print": [
+   {
+    "src": "assets/results/image/woodblock-print.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "A horse-drawn hay wagon crossing a shallow river beside a farmhouse in the English countryside, woodblock print",
+    "note": "원본의 전원 풍경과 마차 구도를 유지하며 굵은 윤곽선, 평면 색상, 나뭇결 질감의 목판화로 변환했습니다.",
+    "auto": true,
+    "date": "2026-12-09"
+   }
+  ],
+  "linocut": [
+   {
+    "src": "assets/results/image/linocut.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "Portrait of a young woman with a copper bob haircut, a lake and hills softly blurred behind her, linocut print",
+    "note": "원본 인물과 호수·언덕 구도를 유지하며 거친 조각칼 자국이 드러나는 흑백 리노컷 판화로 변환했습니다.",
+    "auto": true,
+    "date": "2026-12-09"
+   }
+  ],
+  "stained-glass": [
+   {
+    "src": "assets/results/image/stained-glass.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "A horse-drawn hay wagon crossing a shallow river beside a farmhouse in the English countryside, stained glass",
+    "note": "원본의 시골 풍경과 구도를 유지하면서 굵은 납선으로 나뉜 반투명 유리 색면의 스테인드글라스 표현을 적용했습니다.",
+    "auto": true,
+    "date": "2026-12-09"
+   }
+  ],
+  "mosaic": [
+   {
+    "src": "assets/results/image/mosaic.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "A horse-drawn hay wagon crossing a shallow river beside a farmhouse in the English countryside, mosaic tiles",
+    "note": "원본의 장면과 구도를 유지하면서 전체를 작은 모자이크 타일 조각으로 표현했습니다.",
+    "auto": true,
+    "date": "2026-12-09"
+   }
+  ],
+  "blueprint": [
+   {
+    "src": "assets/results/image/blueprint.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "A white ceramic mug on a white table against a plain wall, technical blueprint",
+    "note": "원본의 머그컵과 구도를 유지하면서 파란 바탕에 흰 선으로 표현한 기술 도면 스타일로 변경했습니다.",
+    "auto": true,
+    "date": "2026-12-09"
+   }
+  ],
+  "sticker-design": [
+   {
+    "src": "assets/results/image/sticker-design.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "Portrait of a young woman with a copper bob haircut, a lake and hills softly blurred behind her, die-cut sticker, white border",
+    "note": "원본 인물과 호수·언덕 구도를 유지하면서 배경을 단순화하고 인물 윤곽에 흰 테두리를 둘러 다이컷 스티커 디자인을 적용했습니다.",
+    "auto": true,
+    "date": "2026-12-09"
+   }
   ]
  }
 }

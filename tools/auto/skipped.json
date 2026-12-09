@@ -68,5 +68,10 @@
   "tries": 1,
   "last": "skip: 이미지 생성 도구의 응답 지연으로 결과 생성 및 out.png 저장을 확인하지 못했습니다.",
   "final": true
+ },
+ "impressionism": {
+  "tries": 1,
+  "last": "skip: 이미지 생성 도구의 안전 시스템이 출력을 차단하여 결과를 저장하지 못했습니다.",
+  "final": true
  }
 }
