@@ -102,11 +102,13 @@
     document.title = '분해실 · 잘 만든 것을 뜯어보고 다시 만들기';
     const all = await loadAll();
     const total = all.reduce((a, d) => a + (d ? d.syntax.length : 0), 0);
+    const start = WORKS.find((w, i) => all[i]?.moments.length);
     app.replaceChildren(
       el('section', 'hero',
         el('span', 'tag', 'syntax × sequence'),
         el('h1', null, '잘 만든 것은 ', el('em', null, '왜'), ' 손에서 안 놓일까요'),
-        el('p', null, '기능 목록으로는 안 보여요. 직접 사용자가 되어 겪은 순서를 적고, 그 안에서 되풀이되는 문법을 뽑아요. 그리고 그 문법으로 내 것을 만들어요.'),
+        el('p', null, '앱과 게임에 빠져드는 이유를 장면으로 살펴봐요. 마음에 든 규칙은 내 작품에 써먹어요.'),
+        start ? el('a', { class: 'btn hot start', href: '#/w/' + start.id }, start.name + '부터 살펴봐요 →') : null,
         el('div', 'flow', el('div', null, el('b', null, '① 겪기'), el('span', null, '어디서 뜨거워지고 식는지')), el('div', null, el('b', null, '② 뜯기'), el('span', null, '다시 쓸 수 있는 규칙으로')), el('div', null, el('b', null, '③ 다시 만들기'), el('span', null, '고른 규칙으로 조립')))),
       el('section', 'sec', secH('01', '뜯어본 작품', `작품 ${WORKS.length}개 · 문법 ${total}개`),
         el('div', 'works', WORKS.map((w, i) => { const d = all[i]; if (!d) return null;
