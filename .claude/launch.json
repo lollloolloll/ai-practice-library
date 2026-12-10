@@ -1,6 +1,7 @@
 {
   "version": "0.0.1",
   "configurations": [
-    { "name": "lexicon", "runtimeExecutable": "python", "runtimeArgs": ["-m", "http.server", "8765", "--bind", "127.0.0.1"], "port": 8765 }
+    { "name": "lexicon", "runtimeExecutable": "python", "runtimeArgs": ["-m", "http.server", "8765", "--bind", "127.0.0.1"], "port": 8765 },
+    { "name": "polish-cap", "runtimeExecutable": "python", "runtimeArgs": ["-m", "http.server", "8770", "--bind", "127.0.0.1", "--directory", "C:/Users/skdhu/AppData/Local/Temp/claude/519632fc9c6ba0a7/93fb4632-14c0-41bb-8ef4-e0dd713d96cf/scratchpad/cap"], "port": 8770 }
   ]
 }
