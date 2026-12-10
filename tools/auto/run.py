@@ -7,6 +7,7 @@
   python tools/auto/run.py            하루 몫(기본 10개) 실행
   python tools/auto/run.py --dry      할 일 목록만 보기
   python tools/auto/run.py --limit 1  하나만 해 보기
+  python tools/auto/run.py --improve  분해실 주간 개선만 지금 실행 (improve.py)
 """
 import argparse, datetime, json, os, re, shutil, subprocess, sys, time
 
@@ -205,6 +206,10 @@ def publish(made):
     sh(['git', 'add', '-A', 'assets/results', 'data/results-media.js', 'data/results-media.json', 'lexicon.html', 'tools/auto/skipped.json', 'tools/auto/log.md'])
     msg = '자동 실제 결과: 이미지 %d개 (%s)\n\nGPT 이미지(ChatGPT 구독, Codex CLI)로 생성, tools/auto/run.py가 검사 후 등록' % (
         len(made), ', '.join(made))
+    return commit_push(msg)
+
+
+def commit_push(msg):
     sh(['git', '-c', 'user.name=lexicon-auto', '-c', 'user.email=lexicon-auto@users.noreply.github.com', 'commit', '-q', '-m', msg])
     for _ in range(3):
         if not sh(['git', 'push', '-q', 'origin', 'HEAD:main'], check=False).returncode:
@@ -219,6 +224,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--limit', type=int)
     ap.add_argument('--dry', action='store_true')
+    ap.add_argument('--improve', action='store_true')
     a = ap.parse_args()
     os.makedirs(os.path.join(HOME, 'logs'), exist_ok=True)
     LOG = os.path.join(HOME, 'logs', datetime.date.today().isoformat() + '.log')
@@ -236,8 +242,24 @@ def main():
         os.remove(lock)
 
 
+def weekly(a):
+    """분해실 주간 개선. 실패해도 이미지 작업은 이어서 해요."""
+    if not a.improve and (a.dry or a.limit is not None):
+        return
+    try:
+        sys.path.insert(0, os.path.join(REPO, 'tools', 'auto'))
+        import improve
+        improve.run(sys.modules[__name__], force=a.improve, dry=a.dry)
+    except Exception as e:
+        log('주간 개선 오류:', repr(e))
+        sh(['git', 'reset', '-q', '--hard', 'HEAD'], check=False)
+
+
 def run(a):
     sync_repo()
+    weekly(a)
+    if a.improve:
+        return
     stp = os.path.join(HOME, 'state.json')
     state = jload(stp, {})
     today = datetime.date.today().isoformat()

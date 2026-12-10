@@ -9,6 +9,21 @@ PC가 켜져 있을 때 하루 10개씩, ChatGPT 구독(Codex CLI)으로 이미�
 3. **검사** (`run.py`): 파일, 크기, 원본과 같은지 확인해요. 실패 2번이거나 GPT가 건너뛰면 [skipped.json](skipped.json)에 남기고 다시 하지 않아요.
 4. **올리기** (`run.py`): `assets/results/image/`에 넣고 `data/results-media.*`에 등록해서 `main`에 푸시해요. 사이트에는 "GPT 자동 생성"으로 표시돼요.
 
+## 분해실 주간 개선 (`improve.py`)
+
+마지막 개선에서 7일이 지났으면 매일 실행의 맨 앞에서 한 번 돌아요. 별도 예약은 없어요.
+
+1. **써 보기**: 크롬으로 모든 화면을 찍어 GPT에게 보여 줘요. 주마다 살펴볼 곳이 바뀌어요(`FOCUS`: 처음 10초 → 순서 → 문법 → 조립대 → 휴대폰 → 다시 오기).
+2. **고치기** (GPT): 복사본에서 한 가지만 고쳐요. 규칙은 [improve/AGENTS.md](improve/AGENTS.md). 고칠 게 없으면 건너뛰어요.
+3. **검사** (`improve.py`): 고친 파일·분량·바깥 주소, 모든 화면과 링크, 장면 넘기기, 담기 → 주문서 흐름을 확인해요.
+4. **검토** (다른 GPT): 전후 화면과 바뀐 코드를 보고 통과나 반려를 정해요. 걸리면 한 번 더 고치고, 또 걸리면 버려요.
+5. **올리기**: 전후 사진과 이유를 [docs/weekly/](../../docs/weekly/README.md)에 남기고 푸시해요.
+
+- 지금 한 번 실행: `python tools/auto/run.py --improve` (`--dry`를 붙이면 올리지 않아요)
+- 되돌리기: `git log --grep="분해실 주간 개선"`에서 찾아 `git revert <커밋>`
+- 방향 바꾸기: `improve/AGENTS.md`, `FOCUS`. 주기는 `EVERY`
+- 새 작품 추가나 체험 내용은 건드리지 않아요. 직접 겪어야 하는 일이라서요.
+
 ## 어디서 도나
 
 - 작업 폴더가 아니라 `%USERPROFILE%\lexicon-auto\repo` 복사본에서 돌아요. 원래 폴더는 `git pull`만 하면 결과가 따라와요.

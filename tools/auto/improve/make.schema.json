@@ -1,0 +1,13 @@
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": ["status", "title", "why", "before", "after", "screen"],
+ "properties": {
+  "status": {"type": "string", "enum": ["ok", "skip"]},
+  "title": {"type": "string"},
+  "why": {"type": "string"},
+  "before": {"type": "string"},
+  "after": {"type": "string"},
+  "screen": {"type": "string", "enum": ["home", "work", "grammar", "bench"]}
+ }
+}
