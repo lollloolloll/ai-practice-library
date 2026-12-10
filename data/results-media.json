@@ -1605,6 +1605,116 @@
     "auto": true,
     "date": "2026-12-09"
    }
+  ],
+  "post-impressionism": [
+   {
+    "src": "assets/results/image/post-impressionism.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "A horse-drawn hay wagon crossing a shallow river beside a farmhouse in the English countryside, Post-Impressionism",
+    "note": "원본의 시골 풍경과 마차 구도를 유지하면서 두껍게 소용돌이치는 붓질과 강렬한 색의 후기인상주의 화풍을 적용했습니다.",
+    "auto": true,
+    "date": "2026-12-10"
+   }
+  ],
+  "expressionism": [
+   {
+    "src": "assets/results/image/expressionism.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "Portrait of a young woman with a copper bob haircut, a lake and hills softly blurred behind her, Expressionism",
+    "note": "원본의 인물과 호수·언덕 구도를 유지하면서 형태 왜곡과 과장된 색채로 표현주의를 적용했습니다.",
+    "auto": true,
+    "date": "2026-12-10"
+   }
+  ],
+  "surrealism": [
+   {
+    "src": "assets/results/image/surrealism.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "An empty downtown street with tram tracks running between tall buildings, Surrealism",
+    "note": "원본 거리 구도를 유지하면서 전차 선로를 공중 고리로 휘고 건물 상부를 굽혀 꿈같은 초현실주의를 적용했습니다.",
+    "auto": true,
+    "date": "2026-12-10"
+   }
+  ],
+  "art-nouveau": [
+   {
+    "src": "assets/results/image/art-nouveau.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "Portrait of a young woman with a copper bob haircut, a lake and hills softly blurred behind her, Art Nouveau",
+    "note": "원본의 인물과 호수·언덕 구도를 유지하며 흐르는 곡선과 식물 장식의 아르누보 포스터 양식을 적용했습니다.",
+    "auto": true,
+    "date": "2026-12-10"
+   }
+  ],
+  "art-deco": [
+   {
+    "src": "assets/results/image/art-deco.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "An empty downtown street with tram tracks running between tall buildings, Art Deco",
+    "note": "원본 거리와 트램 선로의 구도를 유지하며 건물 외벽에 기하학적 대칭과 금색 아르데코 장식을 적용했습니다.",
+    "auto": true,
+    "date": "2026-12-10"
+   }
+  ],
+  "bauhaus": [
+   {
+    "src": "assets/results/image/bauhaus.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "Portrait of a young woman with a copper bob haircut, a lake and hills softly blurred behind her, Bauhaus",
+    "note": "원본 인물과 호수·언덕 구도를 유지하면서 기본 도형과 원색을 활용한 바우하우스 스타일로 표현했습니다.",
+    "auto": true,
+    "date": "2026-12-10"
+   }
+  ],
+  "swiss-style": [
+   {
+    "src": "assets/results/image/swiss-style.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "An empty downtown street with tram tracks running between tall buildings, Swiss International Style",
+    "note": "원본의 거리와 선로 구도를 유지하며 건물에 기하학적 그리드와 절제된 색면, 비대칭 여백의 스위스 국제주의 스타일을 적용했습니다.",
+    "auto": true,
+    "date": "2026-12-10"
+   }
+  ],
+  "pop-art": [
+   {
+    "src": "assets/results/image/pop-art.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "Portrait of a young woman with a copper bob haircut, a lake and hills softly blurred behind her, Pop Art",
+    "note": "원본의 인물과 호수·언덕 구도를 유지하며 강한 원색과 벤데이 도트, 굵은 윤곽선의 팝아트 스타일을 적용했습니다.",
+    "auto": true,
+    "date": "2026-12-10"
+   }
+  ],
+  "ukiyo-e": [
+   {
+    "src": "assets/results/image/ukiyo-e.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "A horse-drawn hay wagon crossing a shallow river beside a farmhouse in the English countryside, Ukiyo-e",
+    "note": "원본의 영국 시골 풍경과 마차 구도를 유지하면서 평면 색과 굵은 윤곽의 우키요에 목판화풍을 적용했습니다.",
+    "auto": true,
+    "date": "2026-12-10"
+   }
+  ],
+  "baroque": [
+   {
+    "src": "assets/results/image/baroque.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "Portrait of a young woman with a copper bob haircut, a lake and hills softly blurred behind her, Baroque",
+    "note": "원본의 인물과 호수·언덕 배경을 유지하면서 극적인 명암과 풍부한 유화 질감의 바로크 회화풍을 적용했습니다.",
+    "auto": true,
+    "date": "2026-12-10"
+   }
   ]
  }
 }
