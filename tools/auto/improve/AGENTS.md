@@ -37,4 +37,5 @@ Korean, 해요체, one message per sentence, only the words needed (Toss writing
 ## Answer
 
 JSON matching the schema. `title`, `why`, `before`, `after` are Korean 해요체, one short sentence each, written for the owner, without code names.
+Do not mention testing or that you could not run it; a script tests your work afterwards.
 `screen` is the one screen where the change is most visible.
