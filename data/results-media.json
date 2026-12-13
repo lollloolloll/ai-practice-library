@@ -1715,6 +1715,105 @@
     "auto": true,
     "date": "2026-12-10"
    }
+  ],
+  "realism": [
+   {
+    "src": "assets/results/image/realism.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "A horse-drawn hay wagon crossing a shallow river beside a farmhouse in the English countryside, Realism / hyperrealism",
+    "note": "원본의 장면과 구도를 유지하며 사물의 질감과 물의 반사를 극사실 회화처럼 정밀하게 묘사했습니다.",
+    "auto": true,
+    "date": "2026-12-13"
+   }
+  ],
+  "cubism": [
+   {
+    "src": "assets/results/image/cubism.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "Portrait of a young woman with a copper bob haircut, a lake and hills softly blurred behind her, Cubism",
+    "note": "구릿빛 단발의 인물과 호수·언덕 배경을 유지하면서 여러 시점이 겹치는 기하학적 면으로 입체주의를 적용했습니다.",
+    "auto": true,
+    "date": "2026-12-13"
+   }
+  ],
+  "minimalism": [
+   {
+    "src": "assets/results/image/minimalism.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "A white ceramic mug on a white table against a plain wall, Minimalism",
+    "note": "머그컵과 원래 구도를 유지하고 배경의 질감과 색조를 단순화해 넓은 여백과 절제된 흰색을 강조했습니다.",
+    "auto": true,
+    "date": "2026-12-13"
+   }
+  ],
+  "vaporwave": [
+   {
+    "src": "assets/results/image/vaporwave.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "Portrait of a young woman with a copper bob haircut, a lake and hills softly blurred behind her, vaporwave",
+    "note": "원본 인물과 호수 배경 구도를 유지하면서 분홍·보라 그라디언트와 레트로 CG 질감의 vaporwave 미학을 적용했습니다.",
+    "auto": true,
+    "date": "2026-12-13"
+   }
+  ],
+  "synthwave": [
+   {
+    "src": "assets/results/image/synthwave.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "An empty downtown street with tram tracks running between tall buildings, synthwave / retrowave",
+    "note": "원본 거리와 트램 선로 구도를 유지하면서 분홍·청록 네온 조명, 석양과 도로 그리드로 신스웨이브 분위기를 적용했습니다.",
+    "auto": true,
+    "date": "2026-12-13"
+   }
+  ],
+  "cyberpunk": [
+   {
+    "src": "assets/results/image/cyberpunk.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "An empty downtown street with tram tracks running between tall buildings, cyberpunk",
+    "note": "원본의 빈 거리와 전차 선로 구도를 유지하며 비와 네온 반사, 낡은 건물에 첨단 설비가 공존하는 사이버펑크 분위기를 적용했습니다.",
+    "auto": true,
+    "date": "2026-12-13"
+   }
+  ],
+  "steampunk": [
+   {
+    "src": "assets/results/image/steampunk.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "An empty downtown street with tram tracks running between tall buildings, steampunk",
+    "note": "원본의 빈 도심 거리와 전차 선로 구도를 유지하며 건물과 가로등에 황동 배관·톱니바퀴·증기기관을 더해 빅토리아 시대풍 스팀펑크를 적용했습니다.",
+    "auto": true,
+    "date": "2026-12-13"
+   }
+  ],
+  "solarpunk": [
+   {
+    "src": "assets/results/image/solarpunk.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "An empty downtown street with tram tracks running between tall buildings, solarpunk",
+    "note": "원본의 도심 거리와 트램 선로 구도를 유지하며 건물과 보도에 녹지와 태양광 패널을 더해 밝은 솔라펑크 도시로 표현했습니다.",
+    "auto": true,
+    "date": "2026-12-13"
+   }
+  ],
+  "magical-realism": [
+   {
+    "src": "assets/results/image/magical-realism.jpg",
+    "type": "image",
+    "model": "GPT 이미지 (ChatGPT 구독 · Codex CLI 자동)",
+    "prompt": "Portrait of a young woman with a copper bob haircut, a lake and hills softly blurred behind her, magical realism",
+    "note": "원본 인물과 호수 구도를 유지하면서 수면 위에 떠 있는 물결을 자연스럽게 더해 마술적 사실주의를 표현했습니다.",
+    "auto": true,
+    "date": "2026-12-13"
+   }
   ]
  }
 }

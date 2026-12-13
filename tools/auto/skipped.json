@@ -73,5 +73,10 @@
   "tries": 1,
   "last": "skip: 이미지 생성 도구의 안전 시스템이 출력을 차단하여 결과를 저장하지 못했습니다.",
   "final": true
+ },
+ "renaissance": {
+  "tries": 1,
+  "last": "fail: 15분 안에 끝나지 않았어요",
+  "final": false
  }
 }
