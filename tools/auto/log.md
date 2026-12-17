@@ -184,3 +184,13 @@
 | 2026-12-13 | steampunk | ok | 원본의 빈 도심 거리와 전차 선로 구도를 유지하며 건물과 가로등에 황동 배관·톱니바퀴·증기기관을 더해 빅토리아 시대풍 스팀펑크를 적용했습니다. |
 | 2026-12-13 | solarpunk | ok | 원본의 도심 거리와 트램 선로 구도를 유지하며 건물과 보도에 녹지와 태양광 패널을 더해 밝은 솔라펑크 도시로 표현했습니다. |
 | 2026-12-13 | magical-realism | ok | 원본 인물과 호수 구도를 유지하면서 수면 위에 떠 있는 물결을 자연스럽게 더해 마술적 사실주의를 표현했습니다. |
+| 2026-12-17 | renaissance | fail | JSON 답이 없어요 (종료 코드 1) |
+| 2026-12-17 | mid-century-modern | fail | JSON 답이 없어요 (종료 코드 1) |
+| 2026-12-17 | skin-texture | fail | JSON 답이 없어요 (종료 코드 1) |
+| 2026-12-17 | airbrushed | fail | JSON 답이 없어요 (종료 코드 1) |
+| 2026-12-17 | fabric-detail | fail | JSON 답이 없어요 (종료 코드 1) |
+| 2026-12-17 | material-specific | fail | JSON 답이 없어요 (종료 코드 1) |
+| 2026-12-17 | weathered | fail | JSON 답이 없어요 (종료 코드 1) |
+| 2026-12-17 | pristine | fail | JSON 답이 없어요 (종료 코드 1) |
+| 2026-12-17 | subsurface-scattering | fail | JSON 답이 없어요 (종료 코드 1) |
+| 2026-12-17 | wet-look | fail | JSON 답이 없어요 (종료 코드 1) |

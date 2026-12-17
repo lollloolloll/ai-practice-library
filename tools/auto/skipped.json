@@ -75,8 +75,53 @@
   "final": true
  },
  "renaissance": {
+  "tries": 2,
+  "last": "fail: JSON 답이 없어요 (종료 코드 1)",
+  "final": true
+ },
+ "mid-century-modern": {
   "tries": 1,
-  "last": "fail: 15분 안에 끝나지 않았어요",
+  "last": "fail: JSON 답이 없어요 (종료 코드 1)",
+  "final": false
+ },
+ "skin-texture": {
+  "tries": 1,
+  "last": "fail: JSON 답이 없어요 (종료 코드 1)",
+  "final": false
+ },
+ "airbrushed": {
+  "tries": 1,
+  "last": "fail: JSON 답이 없어요 (종료 코드 1)",
+  "final": false
+ },
+ "fabric-detail": {
+  "tries": 1,
+  "last": "fail: JSON 답이 없어요 (종료 코드 1)",
+  "final": false
+ },
+ "material-specific": {
+  "tries": 1,
+  "last": "fail: JSON 답이 없어요 (종료 코드 1)",
+  "final": false
+ },
+ "weathered": {
+  "tries": 1,
+  "last": "fail: JSON 답이 없어요 (종료 코드 1)",
+  "final": false
+ },
+ "pristine": {
+  "tries": 1,
+  "last": "fail: JSON 답이 없어요 (종료 코드 1)",
+  "final": false
+ },
+ "subsurface-scattering": {
+  "tries": 1,
+  "last": "fail: JSON 답이 없어요 (종료 코드 1)",
+  "final": false
+ },
+ "wet-look": {
+  "tries": 1,
+  "last": "fail: JSON 답이 없어요 (종료 코드 1)",
   "final": false
  }
 }
