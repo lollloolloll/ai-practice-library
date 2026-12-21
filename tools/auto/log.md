@@ -194,3 +194,13 @@
 | 2026-12-17 | pristine | fail | JSON 답이 없어요 (종료 코드 1) |
 | 2026-12-17 | subsurface-scattering | fail | JSON 답이 없어요 (종료 코드 1) |
 | 2026-12-17 | wet-look | fail | JSON 답이 없어요 (종료 코드 1) |
+| 2026-12-21 | mid-century-modern | fail | JSON 답이 없어요 (종료 코드 1) |
+| 2026-12-21 | skin-texture | fail | JSON 답이 없어요 (종료 코드 1) |
+| 2026-12-21 | airbrushed | fail | JSON 답이 없어요 (종료 코드 1) |
+| 2026-12-21 | fabric-detail | fail | JSON 답이 없어요 (종료 코드 1) |
+| 2026-12-21 | material-specific | fail | JSON 답이 없어요 (종료 코드 1) |
+| 2026-12-21 | weathered | fail | JSON 답이 없어요 (종료 코드 1) |
+| 2026-12-21 | pristine | fail | JSON 답이 없어요 (종료 코드 1) |
+| 2026-12-21 | subsurface-scattering | fail | JSON 답이 없어요 (종료 코드 1) |
+| 2026-12-21 | wet-look | fail | JSON 답이 없어요 (종료 코드 1) |
+| 2026-12-21 | photorealistic | fail | JSON 답이 없어요 (종료 코드 1) |
