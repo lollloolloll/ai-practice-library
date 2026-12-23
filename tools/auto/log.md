@@ -204,3 +204,9 @@
 | 2026-12-21 | subsurface-scattering | fail | JSON 답이 없어요 (종료 코드 1) |
 | 2026-12-21 | wet-look | fail | JSON 답이 없어요 (종료 코드 1) |
 | 2026-12-21 | photorealistic | fail | JSON 답이 없어요 (종료 코드 1) |
+| 2026-12-23 | photorealistic | fail | JSON 답이 없어요 (종료 코드 1) |
+| 2026-12-23 | quality-tags-placebo | fail | JSON 답이 없어요 (종료 코드 1) |
+| 2026-12-23 | hyper-detailed | fail | JSON 답이 없어요 (종료 코드 1) |
+| 2026-12-23 | octane-render | fail | JSON 답이 없어요 (종료 코드 1) |
+| 2026-12-23 | ray-tracing | fail | JSON 답이 없어요 (종료 코드 1) |
+| 2026-12-23 | score-tags | fail | JSON 답이 없어요 (종료 코드 1) |
